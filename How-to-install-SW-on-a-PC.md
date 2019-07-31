@@ -1,1 +1,1 @@
-[Project Presentation](docs/ValleyRoboticsSw.pdf "Install SW on PC PDF")
+[Install SW on PC](docs/ValleyRoboticsSw.pdf "Install SW on PC PDF")
